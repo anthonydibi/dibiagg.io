@@ -174,9 +174,9 @@ const projects = [
     name: 'RaidGuessr',
     desc: 'A daily puzzle game for MMO raids.',
     href: 'https://raidguessr.dev/',
-    videoSrc: '/raidguessr-showcase.mp4',
-    videoPosition: '38.5% center',
-    videoOffsetY: '15%',
+    videoSrc: '/raidguessr-showcase.mp4?v=e0e347a5',
+    videoHeight: '250px',
+    videoOffsetY: '75px',
     videoBackground: '#080b16',
   },
   {
@@ -846,7 +846,7 @@ export default function About({ latestBlogPost }) {
                           top={project.videoOffsetY ?? 0}
                           left={0}
                           w="100%"
-                          h="100%"
+                          h={project.videoHeight ?? '100%'}
                           objectFit={project.videoFit ?? 'cover'}
                           objectPosition={
                             project.videoPosition ?? 'center center'
